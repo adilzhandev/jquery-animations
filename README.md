@@ -6,13 +6,13 @@
 
 Assignment 6 · *Web Technologies 1* · Astana IT University
 
-### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A6/)
+### [🔗 Open the live website](https://adilzhandev.github.io/jquery-animations/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-3.7-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A6?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A6?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/jquery-animations?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/jquery-animations?style=flat-square)
 
 [Run on localhost](#run-on-localhost) •
 [Where to find each task](#where-to-find-each-task) •
@@ -27,8 +27,8 @@ Assignment 6 · *Web Technologies 1* · Astana IT University
 
 This project demonstrates jQuery selectors, effects, DOM changes and animations. It uses plain HTML, CSS and JavaScript with jQuery 3.7.1 from a CDN. The mini project is a bouncing ball with Start, Pause and Reset buttons. Each assignment part has a separate page, connected by the navigation bar.
 
-**Website:** [Open the assignment](https://adilzhandev.github.io/AITU-WT-A6/)  
-**Repository:** [adilzhandev/AITU-WT-A6](https://github.com/adilzhandev/AITU-WT-A6)
+**Website:** [Open the assignment](https://adilzhandev.github.io/jquery-animations/)  
+**Repository:** [adilzhandev/jquery-animations](https://github.com/adilzhandev/jquery-animations)
 
 ## Run on localhost
 
